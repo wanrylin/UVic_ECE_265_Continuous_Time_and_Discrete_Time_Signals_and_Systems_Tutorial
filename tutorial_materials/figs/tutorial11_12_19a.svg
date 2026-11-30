@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" role="img" aria-labelledby="title-dt desc-dt">
+  <title id="title-dt">Exercise 12.19(a): discrete-time feedback system</title>
+  <desc id="desc-dt">X and positive feedback are summed. The sum goes directly to the output sum and through a two-sample delay. The delayed signal splits: gain a feeds the first sum, and gain 2 feeds the output sum. Both output inputs are added.</desc>
+  <rect width="720" height="252" fill="#fff"/>
+  <defs>
+    <marker id="arrow-dt" markerWidth="8" markerHeight="8" refX="7.6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#172033"/>
+    </marker>
+  </defs>
+  <g fill="white" stroke="#172033" stroke-width="2.1">
+    <circle cx="128" cy="66" r="14"/>
+    <circle cx="600" cy="66" r="14"/>
+    
+    <rect x="294" y="110" width="92" height="49"/>
+    <rect x="205" y="184" width="66" height="38"/>
+    <rect x="422" y="184" width="66" height="38"/>
+  </g>
+  <g fill="none" stroke="#172033" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-dt)">
+    <path d="M57 66H114"/>
+    <path d="M142 66H340"/>
+    <path d="M340 66H586"/>
+    <path d="M614 66H670"/>
+    <path d="M340 66V110"/>
+    <path d="M340 159V203"/>
+    <path d="M340 203H271"/>
+    <path d="M205 203H128V80"/>
+    <path d="M340 203H422"/>
+    <path d="M488 203H600V80"/>
+  </g>
+  <g stroke="#172033" stroke-width="2.1">
+    <path d="M121 66h14m-7-7v14M593 66h14m-7-7v14"/>
+    
+  </g>
+  <g fill="#172033">
+    <circle cx="340" cy="66" r="3.5"/>
+    <circle cx="340" cy="203" r="3.5"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="22" fill="#172033" text-anchor="middle">
+    <text x="39" y="74" font-style="italic">X</text>
+    <text x="685" y="74" font-style="italic">Y</text>
+    <text x="238" y="210" font-style="italic">a</text>
+    <text x="455" y="210">2</text>
+    <text x="340" y="142"><tspan font-style="italic">z</tspan><tspan dy="-9" font-size="15">&#x2212;2</tspan></text>
+  </g>
+</svg>

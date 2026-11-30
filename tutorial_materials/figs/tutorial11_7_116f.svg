@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" role="img" aria-labelledby="title-ct desc-ct">
+  <title id="title-ct">Exercise 7.116(f): continuous-time feedback system</title>
+  <desc id="desc-ct">X and positive feedback are summed, and the sum passes through gain 2. After gain 2, the direct branch passes through gain 1/2 to the output sum. The other branch passes through 1/(s+2) and splits: gain a feeds the first sum, and gain 2 feeds the output sum. Both output inputs are added.</desc>
+  <rect width="720" height="252" fill="#fff"/>
+  <defs>
+    <marker id="arrow-ct" markerWidth="8" markerHeight="8" refX="7.6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#172033"/>
+    </marker>
+  </defs>
+  <g fill="white" stroke="#172033" stroke-width="2.1">
+    <circle cx="128" cy="66" r="14"/>
+    <circle cx="600" cy="66" r="14"/>
+    <rect x="218" y="47" width="70" height="38"/>
+    <rect x="422" y="47" width="66" height="38"/>
+    <rect x="294" y="110" width="92" height="49"/>
+    <rect x="205" y="184" width="66" height="38"/>
+    <rect x="422" y="184" width="66" height="38"/>
+  </g>
+  <g fill="none" stroke="#172033" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#arrow-ct)">
+    <path d="M57 66H114"/>
+    <path d="M142 66H218"/>
+    <path d="M288 66H340"/>
+    <path d="M340 66H422"/>
+    <path d="M488 66H586"/>
+    <path d="M614 66H670"/>
+    <path d="M340 66V110"/>
+    <path d="M340 159V203"/>
+    <path d="M340 203H271"/>
+    <path d="M205 203H128V80"/>
+    <path d="M340 203H422"/>
+    <path d="M488 203H600V80"/>
+  </g>
+  <g stroke="#172033" stroke-width="2.1">
+    <path d="M121 66h14m-7-7v14M593 66h14m-7-7v14"/>
+    <path d="M319 133h42" stroke-width="1.5"/>
+  </g>
+  <g fill="#172033">
+    <circle cx="340" cy="66" r="3.5"/>
+    <circle cx="340" cy="203" r="3.5"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="22" fill="#172033" text-anchor="middle">
+    <text x="39" y="74" font-style="italic">X</text>
+    <text x="685" y="74" font-style="italic">Y</text>
+    <text x="238" y="210" font-style="italic">a</text>
+    <text x="455" y="210">2</text>
+    <text x="253" y="73">2</text>
+    <text x="455" y="73">1/2</text>
+    <text x="340" y="128" font-size="19">1</text>
+    <text x="340" y="152" font-size="19"><tspan font-style="italic">s</tspan> + 2</text>
+  </g>
+</svg>

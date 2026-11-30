@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="295" viewBox="0 0 810 295" role="img" aria-labelledby="title desc">
+  <title id="title">12.19(a): block diagram with internal signals and branch products</title>
+  <desc id="desc">The first summer adds X and aW to form V. The upper branch sends V to the output summer. The delay multiplies V by z to the minus two to give W. Its two gain blocks produce aW and 2W, respectively. The output summer gives Y equals V plus 2W.</desc>
+  <rect width="810" height="295" fill="white"/>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L9 4 0 8Z" fill="#172033"/>
+    </marker>
+  </defs>
+  <g fill="white" stroke="#172033" stroke-width="2.2">
+    <circle cx="130" cy="78" r="15"/>
+    <circle cx="655" cy="78" r="15"/>
+    <rect x="324" y="123" width="92" height="50"/>
+    <rect x="235" y="209" width="67" height="40"/>
+    <rect x="439" y="209" width="67" height="40"/>
+  </g>
+  <g fill="none" stroke="#172033" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M63 78H115"/>
+    <path d="M145 78H370"/>
+    <path d="M370 78H640"/>
+    <path d="M670 78H758"/>
+    <path d="M370 78V123"/>
+    <path d="M370 173V229"/>
+    <path d="M370 229H302"/>
+    <path d="M235 229H130V93"/>
+    <path d="M370 229H439"/>
+    <path d="M506 229H655V93"/>
+  </g>
+  <g stroke="#172033" stroke-width="2.2">
+    <path d="M123 78h14m-7-7v14M648 78h14m-7-7v14"/>
+  </g>
+  <g fill="#172033">
+    <circle cx="370" cy="78" r="4"/>
+    <circle cx="370" cy="229" r="4"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="24" fill="#172033" text-anchor="middle">
+    <text x="45" y="86" font-style="italic">X</text>
+    <text x="778" y="86" font-style="italic">Y</text>
+    <text x="268.5" y="237" font-style="italic">a</text>
+    <text x="472.5" y="237">2</text>
+    <text x="370" y="157"><tspan font-style="italic">z</tspan><tspan dy="-9" font-size="16">&#x2212;2</tspan></text>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="23" fill="#114b86" text-anchor="middle" font-style="italic">
+    <text x="370" y="48">V <tspan font-style="normal">=</tspan> X <tspan font-style="normal">+</tspan> aW</text>
+    <text x="532" y="64">V</text>
+    <text x="716" y="48">Y <tspan font-style="normal">=</tspan> V <tspan font-style="normal">+ 2</tspan>W</text>
+    <text x="370" y="271">W <tspan font-style="normal">=</tspan> z<tspan dy="-9" font-size="16" font-style="normal">&#x2212;2</tspan><tspan dy="9">V</tspan></text>
+    <text x="200" y="203">aW <tspan font-style="normal">=</tspan> az<tspan dy="-9" font-size="16" font-style="normal">&#x2212;2</tspan><tspan dy="9">V</tspan></text>
+    <text x="581" y="208"><tspan font-style="normal">2</tspan>W <tspan font-style="normal">= 2</tspan>z<tspan dy="-9" font-size="16" font-style="normal">&#x2212;2</tspan><tspan dy="9">V</tspan></text>
+  </g>
+</svg>
